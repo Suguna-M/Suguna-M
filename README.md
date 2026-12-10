@@ -1,35 +1,28 @@
-I'm currently doing my internship in Elevate labs.
-My 1st day task includes Data cleaning, handling nulls, encoding, feature scaling. 
+# Hi, I'm Suguna M 👋
 
-To complete the given task I have done several steps which includes:
+Final year B. Tech Artificial Intelligence & Data Science student and aspiring Software Developer working with **Java, Spring Boot, React, and MySQL**.
 
-1.Load the given dataset.
-2.Shows basic info about the data.
-3.Fill the missing values (using median or mode).
-4.Convert categorical (text) data into numbers.
-5.Apply feature scaling using MinMaxScaler (values between 0 and 1).
-6.Show boxplots to detect outliers.
-7.Remove the outliers using the IQR method.
+---
 
-Requirements:
+### 📌 Projects
 
-- Python 3.x
-- pandas
-- numpy
-- matplotlib
-- seaborn
-- scikit-learn
-<!--
-**Suguna-M/Suguna-M** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+#### **[FoodBridge AI](https://github.com/Suguna-M/FoodBridgeAI)**
+A full-stack web application that connects surplus food donors with local NGOs to reduce food waste.
+- **Tech Stack:** Java, Spring Boot, Spring Security (JWT), MySQL, React, Bootstrap 5, OpenRouter API
+- **Features:** Role-based access (`Donor`, `NGO`, `Admin`), AI-based food safety assessment, pickup request workflow, and in-app notifications.
 
-Here are some ideas to get you started:
+#### **[EV-Battery-Guardian](https://github.com/Suguna-M/EV-Battery-Guardian)**
+A machine learning application for detecting anomalies and monitoring health diagnostics in Electric Vehicle (EV) battery systems.
+- **Tech Stack:** Python, Scikit-learn, Pandas, Streamlit / Python Web App
+- **Features:** Processes battery telemetry data through a feature engineering and scaling pipeline using trained anomaly detection models (`battery_anomaly_model.pkl`).
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### **[Home Loan Approval Prediction](https://github.com/Suguna-M/home-loan-approval-prediction)** *(Data Science Internship Project)*
+Machine learning system built during my Data Science internship at Thozhil to evaluate credit risk and predict loan approvals.
+- **Tech Stack:** Python, Scikit-learn, XGBoost, MySQL, Streamlit
+- **Work Done:** Data preprocessing, exploratory data analysis (EDA), feature engineering, and model training (Logistic Regression, Random Forest, XGBoost).
+
+---
+
+### 📫 Connect
+- **E-mail:** [suguna.ai.ds@gmail.com](suguna.ai.ds@gmail.com)
+- **LinkedIn:** [https://www.linkedin.com/in/suguna-m-25b574320/](https://www.linkedin.com/in/suguna-m-25b574320/)
